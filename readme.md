@@ -16,8 +16,10 @@ Most AI today creates content (text/images), but it doesn't understand physics o
 |------|-------------|
 | [`chapters/`](chapters/) | Theory and explanations |
 | [`chapters/chapter1_vision.md`](chapters/chapter1_vision.md) | Chapter 1: The Vision Model (VAE) |
+| [`chapters/chapter2_memory.md`](chapters/chapter2_memory.md) | Chapter 2: The Memory Model (MDN-RNN) |
 | [`notebooks/`](notebooks/) | Hands-on experiments |
 | [`notebooks/01_vae_mnist.ipynb`](notebooks/01_vae_mnist.ipynb) | VAE on MNIST: dreaming digits |
+| [`notebooks/02_mdn_rnn_sequence.ipynb`](notebooks/02_mdn_rnn_sequence.ipynb) | MDN-RNN on sine waves: predicting the future |
 
 ---
 
